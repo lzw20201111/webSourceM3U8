@@ -1,5 +1,5 @@
 {
-  "xinyi-radio": "https://35781-live.hlsplay.aodianyun.com/tv_radio_35781/radio_channel_223.m3u8?auth_key=1797396271-0-0-708d85792b83db36d94cb08125b40e84&extra_key=d882Rdi8EXfiY-nyRnOuifRH_WA6zlfLw1HFXZ-8e3dT3IUBTdO6v4W9Z2NogiVvSZuNy7YDsezoOmLBbwnZWoV2ImgfTfrEHv9nP5d5n4C-Rk5SCz-7UoTkxewEqUfNIKNK3f5bLVVYWSWbiPZievNBF6UOV_YCKbDMSQXlSBQ",
-  "xinyi-tv": "http://35781-live.hlsplay.aodianyun.com/tv_radio_35781/tv_channel_643.m3u8?auth_key=1797396271-0-0-639f6bd86a9c92b96ae0c9825ca06335&extra_key=QeNOm3pqvJ5Z4kZng1sgb4EQo9IvegPTSBQESFWCNhAUx__Joi9bHiRkZXt5hEqvN1XyhjVjrh6idozB_cnqLhDaHceV1Kufb9tTVMkHtsRVsUb-ZsgdA9og_E6Bsy5h0GUbtmlxoJ2eGgYL4EB1iuYqOZ6oqiotFuTNQChXmAE",
-  "time": "2026-12-15 04:44"
+  "xinyi-radio": "https://xinyi-relay.pages.dev/xinyi/radio.m3u8",
+  "xinyi-tv": "https://35781-live.hlsplay.aodianyun.com/tv_radio_35781/tv_channel_643.m3u8?auth_key=1797472732-0-0-46507e0b7eede8b5f13d6201cc2bcd62&extra_key=xUKc0oRAngk_rEKyb1LH0xEbt6ZYsTPzFtO9eB0ky9xQYeakMkfkjBokS77DJMWqmZtbp9t7mTBPlabO1aZ9BQW9hl_WYvIAR5Dw78vx66w7iS56uiUTUmfRuzNDgI4Jcj0EbCpDkZMi38L-129fmg",
+  "time": "2026-12-16 09:59"
 }
