@@ -3,10 +3,10 @@
   "tvpage": "ok",
   "pages": "ok",
   "m3u": "ok",
-  "direct": "fail:HTTP 403",
+  "direct": "ok",
   "tvdirect": "fail:HTTP 403",
   "webm3u": "ok",
   "relay": "fail:HTTP 403",
   "relaytv": "fail:HTTP 403",
-  "time": "2026-12-16 12:29"
+  "time": "2026-12-16 18:16"
 }
