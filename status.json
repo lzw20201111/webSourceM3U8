@@ -1,12 +1,12 @@
 {
-  "page": "fail:URLError",
+  "page": "ok",
   "tvpage": "ok",
   "pages": "ok",
-  "m3u": "fail:HTTP 503",
-  "direct": "fail:HTTP 403",
-  "tvdirect": "fail:HTTP 403",
+  "m3u": "ok",
+  "direct": "ok",
+  "tvdirect": "ok",
   "webm3u": "ok",
-  "relay": "fail:HTTP 403",
-  "relaytv": "fail:HTTP 403",
-  "time": "2026-12-17 03:36"
+  "relay": "ok",
+  "relaytv": "ok",
+  "time": "2026-12-17 11:26"
 }
