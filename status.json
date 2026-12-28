@@ -6,7 +6,7 @@
   "direct": "fail:HTTP 403",
   "tvdirect": "fail:HTTP 403",
   "webm3u": "ok",
-  "relay": "fail:URLError",
+  "relay": "fail:HTTP 403",
   "relaytv": "fail:HTTP 403",
-  "time": "2026-12-28 11:07"
+  "time": "2026-12-29 04:14"
 }
