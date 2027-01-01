@@ -1,6 +1,6 @@
 {
-  "page": "ok",
-  "tvpage": "fail:URLError",
+  "page": "fail:URLError",
+  "tvpage": "ok",
   "pages": "ok",
   "m3u": "ok",
   "direct": "fail:HTTP 403",
@@ -8,5 +8,5 @@
   "webm3u": "ok",
   "relay": "fail:HTTP 403",
   "relaytv": "fail:HTTP 403",
-  "time": "2027-01-01 11:56"
+  "time": "2027-01-02 01:41"
 }
